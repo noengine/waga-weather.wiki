@@ -9,3 +9,9 @@ Install and Configure
 Drop Raspbian on a new SD Card, install into Pi
 
 Boot and set up WLAN, hostname, timezone, enable SSH and change pi user password.
+
+Follow Instructions here
+https://gist.github.com/nicokaiser/08aa5b7b3958f171cf61549b70e8a34b
+Until you get to "Clean up /var"
+
+Now run the ansible playbook to install the software applications
